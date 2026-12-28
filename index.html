@@ -1,0 +1,262 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Tanyaaa ❤️</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{min-height:100vh;font-family:'Segoe UI',sans-serif;background:linear-gradient(135deg,#ffd6e7,#e6d6ff,#ffe5d1);color:#542b48;overflow-x:hidden;transition:background 1s}
+.page{display:none;min-height:100vh;width:100%;padding:65px 18px 30px;align-items:center;justify-content:center;flex-direction:column;text-align:center;animation:fadeIn .8s}
+.page.active{display:flex}
+@keyframes fadeIn{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
+h1{font-size:clamp(30px,6vw,48px);margin-bottom:20px;color:#a83270}
+h2{font-size:clamp(25px,5vw,36px);margin-bottom:18px}
+p{font-size:18px;line-height:1.7}
+button{border:0;padding:13px 28px;margin-top:22px;border-radius:30px;background:linear-gradient(135deg,#ff70a6,#c77dff);color:white;font-size:16px;font-weight:bold;cursor:pointer;box-shadow:0 6px 18px #a8327040;transition:transform .2s}
+button:hover{transform:translateY(-3px)}
+.panel{background:#ffffffb8;border:2px solid white;border-radius:24px;padding:24px;width:min(90%,520px);box-shadow:0 12px 35px #8d477c25;margin:15px auto}
+.december{background:linear-gradient(135deg,#ffe0ed,#f0ddff);border:2px dashed #e58ab6;border-radius:18px;padding:18px;margin:20px auto;width:min(90%,430px);font-size:20px;font-weight:bold;color:#a83270}
+.music-controls{position:fixed;top:14px;right:14px;z-index:1000;display:flex;gap:7px}
+.music-controls button{margin:0;padding:10px 13px;font-size:13px;background:#a83270e8}
+.gift-area{margin:25px auto;cursor:pointer;width:160px;height:150px;position:relative}
+.gift-box{width:130px;height:90px;background:#ff5c98;position:absolute;bottom:0;left:15px;border-radius:8px;box-shadow:0 8px 15px #a8327040}
+.gift-box:before{content:"";position:absolute;left:53px;height:100%;width:23px;background:#ffe6a8}
+.gift-lid{width:150px;height:25px;background:#e83e83;position:absolute;top:35px;left:5px;border-radius:7px;transform-origin:left bottom;transition:transform .8s}
+.gift-lid:after{content:"🎀";position:absolute;font-size:35px;left:55px;top:-28px}
+.gift-area.opened .gift-lid{transform:rotate(-35deg) translateY(-25px)}
+.cat-gif{width:min(240px,65vw);max-height:250px;object-fit:contain;border-radius:20px;margin-bottom:20px;animation:float 2.5s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+.sticker{font-size:90px;margin-bottom:18px;animation:bounce 1.5s infinite}
+@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-13px)}}
+body.lights-off{background:#101426}
+body.lights-off #page5 h2,body.lights-off #page5 p,body.lights-off #page6 h1,body.lights-off #page6 p,body.lights-off #page7 h1,body.lights-off #page7 p{color:white!important}
+body.lights-off #page5 .panel,body.lights-off #page6 .panel,body.lights-off #page7 .panel{background:#ffffff12;border-color:#ffffff30}
+.balloon{position:fixed;bottom:-130px;width:45px;height:58px;border-radius:50%;z-index:5;animation:flyUp 5s linear forwards;pointer-events:none}
+.balloon:after{content:"";position:absolute;width:2px;height:55px;background:#ffffffaa;left:50%;top:55px}
+@keyframes flyUp{0%{transform:translateY(0) rotate(0)}100%{transform:translateY(-125vh) rotate(20deg)}}
+#page8{position:relative;overflow:hidden;background:linear-gradient(135deg,#ffd6e7,#e6d6ff)}
+.curtain{position:fixed;z-index:20;top:0;bottom:0;width:50%;background:linear-gradient(90deg,#a83270,#e85d9e,#a83270);transition:transform 2s;pointer-events:none}
+.curtain.left{left:0}.curtain.right{right:0}
+.curtain.open.left{transform:translateX(-105%)}.curtain.open.right{transform:translateX(105%)}
+.final-card{width:min(92%,600px);background:linear-gradient(145deg,#fffaf4,#ffeaf1);border:5px double #e6a0b8;border-radius:25px;padding:30px 25px;box-shadow:0 15px 45px #7b315044;position:relative;z-index:2;margin:20px auto}
+.final-card h2{color:#3e2723!important;font-size:clamp(25px,5vw,34px);margin-bottom:22px}
+.message{color:#613b42;font-size:16px;line-height:1.75;text-align:center;max-width:500px;margin:0 auto}
+.message p{font-size:inherit;line-height:inherit;margin:0 0 15px}
+.message p:last-child{margin-bottom:0}
+.message .short-line{font-family:Georgia,serif;font-style:italic;color:#9b4770;font-size:17px;margin:20px 0}
+.message-divider{width:54px;height:2px;border:0;border-radius:5px;background:#e6a0b8;margin:19px auto}
+.signature{text-align:right;font-family:cursive;font-size:13px;color:#a83270;margin-top:18px}
+.heart{color:#ed5a91;font-size:23px;margin:10px}
+@media(max-width:500px){.page{padding:65px 14px 25px}.final-card{padding:25px 17px}.message{font-size:14px;line-height:1.7}.message p{margin-bottom:13px}.message .short-line{font-size:16px;margin:17px 0}.music-controls{top:8px;right:8px}.music-controls button{font-size:11px;padding:8px 10px}}
+</style>
+</head>
+<body>
+
+<audio id="bgMusic" src="birthday-song.mp3" loop preload="auto"></audio>
+
+<div class="music-controls">
+  <button id="musicButton" onclick="toggleMusic()">♫ Play Song</button>
+  <button id="muteButton" onclick="toggleMute()">🔊</button>
+</div>
+
+<section class="page active" id="page1">
+  <h1>HAPPY BIRTHDAY, TANYAA ❤️</h1>
+  <div class="december">A SPECIAL DECEMBER FOR UHH!</div>
+  <div class="panel"><p>A little surprise is waiting for you...</p></div>
+  <div class="gift-area" id="gift" onclick="openGift()">
+    <div class="gift-lid"></div>
+    <div class="gift-box"></div>
+  </div>
+  <p id="giftInstruction">Tap the gift box 🎁</p>
+  <button id="openGiftButton" style="display:none" onclick="goToPage(2)">OPEN</button>
+</section>
+
+<section class="page" id="page2">
+  <div class="panel">
+    <div style="font-size:75px">🎁</div>
+    <h2>It's Your Special Day</h2>
+    <p>Today is all about you, Tanyaaa! ❤️</p>
+  </div>
+  <button onclick="goToPage(3)">NEXT</button>
+</section>
+
+<section class="page" id="page3">
+  <img class="cat-gif" src="Kawaii Cat Animation Frames.gif" alt="Cute animated cat" onerror="this.style.display='none';document.getElementById('catFallback').style.display='block';">
+  <div id="catFallback" style="display:none;font-size:80px">🐱</div>
+  <h2>Have a look at Madam Jii</h2>
+  <button onclick="goToPage(4)">NEXT</button>
+</section>
+
+<section class="page" id="page4">
+  <div class="sticker">🎁💝</div>
+  <h2>Ready for your suprise?</h2>
+  <p>Something special is waiting...</p>
+  <button onclick="goToPage(5)">Let's Go</button>
+</section>
+
+<section class="page" id="page5">
+  <div class="panel">
+    <div style="font-size:70px">💡</div>
+    <h2>Turn Off Light</h2>
+    <p>Let's make this moment a little more magical.</p>
+    <button id="lightButton" onclick="turnOffLights()">TURN OFF LIGHT</button>
+    <button id="lightNext" style="display:none" onclick="goToPage(6)">NEXT</button>
+  </div>
+</section>
+
+<section class="page" id="page6">
+  <h1>Let the colors fly!</h1>
+  <p>Let's fill the sky with happiness! 🎈</p>
+  <button id="balloonButton" onclick="launchBalloons()">PLAY BALLOON</button>
+  <button id="balloonNext" style="display:none" onclick="goToPage(7)">NEXT</button>
+</section>
+
+<section class="page" id="page7">
+  <div class="panel">
+    <div style="font-size:65px">💌</div>
+    <h1>Almost there...</h1>
+    <p>One last surprise is waiting for you.</p>
+    <button onclick="revealFinal()">SHOW THE MESSAGE</button>
+  </div>
+</section>
+
+<section class="page" id="page8">
+  <div class="curtain left" id="leftCurtain"></div>
+  <div class="curtain right" id="rightCurtain"></div>
+
+  <div class="final-card">
+    <div class="heart">♡ ♡ ♡</div>
+    <h2>HAPPIEST BIRTHDAY TANYAA</h2>
+
+    <div class="message">
+      <p>
+        The girl who never judged me, the girl who was by my side through
+        my ups and downs, the girl who took the time to understand me
+        even when she was struggling herself, the girl who never fails
+        to make me smile when I'm down. My other half, and my soulmate.
+      </p>
+
+      <hr class="message-divider">
+
+      <p>
+        I'm so glad that I met her in a generation full of fake people,
+        but she showed me what a real friend is. She made me see the sun
+        when I only saw the rain. She deserves nothing but happiness
+        and goodness.
+      </p>
+
+      <p class="short-line">
+        I love her to the moon and back. ♡
+      </p>
+
+      <p>
+        I'm so happy to be able to call her my best friend
+        in this whole world.
+      </p>
+    </div>
+
+    <div class="signature">~ From Samyaaa !!</div>
+    <div class="heart">♡ ♡ ♡</div>
+  </div>
+</section>
+
+<script>
+const bgMusic=document.getElementById("bgMusic");
+let musicStarted=false;
+
+function startMusic(){
+  if(musicStarted && !bgMusic.paused) return;
+
+  bgMusic.play().then(()=>{
+    musicStarted=true;
+    document.getElementById("musicButton").textContent="♫ Pause Song";
+  }).catch(()=>{
+    document.getElementById("musicButton").textContent="♫ Play Song";
+  });
+}
+
+function toggleMusic(){
+  if(bgMusic.paused){
+    startMusic();
+  }else{
+    bgMusic.pause();
+    document.getElementById("musicButton").textContent="♫ Play Song";
+  }
+}
+
+function toggleMute(){
+  bgMusic.muted=!bgMusic.muted;
+  document.getElementById("muteButton").textContent=bgMusic.muted?"🔇":"🔊";
+}
+
+function goToPage(number){
+  document.querySelectorAll(".page").forEach(page=>page.classList.remove("active"));
+  document.getElementById("page"+number).classList.add("active");
+  window.scrollTo(0,0);
+}
+
+function openGift(){
+  document.getElementById("gift").classList.add("opened");
+  document.getElementById("giftInstruction").textContent="Your surprise is ready! ❤️";
+  document.getElementById("openGiftButton").style.display="inline-block";
+  startMusic();
+}
+
+function turnOffLights(){
+  document.body.classList.add("lights-off");
+  document.getElementById("lightButton").style.display="none";
+  document.getElementById("lightNext").style.display="inline-block";
+}
+
+function launchBalloons(){
+  const colors=["#ff5c98","#a78bfa","#66c7ff","#ffd166","#7bdcb5","#ff8fab"];
+
+  for(let i=0;i<35;i++){
+    setTimeout(()=>{
+      const balloon=document.createElement("div");
+      balloon.className="balloon";
+      balloon.style.left=Math.random()*95+"vw";
+      balloon.style.background=colors[Math.floor(Math.random()*colors.length)];
+      balloon.style.animationDuration=(4+Math.random()*3)+"s";
+      document.body.appendChild(balloon);
+      setTimeout(()=>balloon.remove(),8000);
+    },i*120);
+  }
+
+  document.getElementById("balloonButton").style.display="none";
+
+  setTimeout(()=>{
+    document.getElementById("balloonNext").style.display="inline-block";
+  },3500);
+}
+
+function revealFinal(){
+  goToPage(8);
+
+  setTimeout(()=>{
+    document.getElementById("leftCurtain").classList.add("open");
+    document.getElementById("rightCurtain").classList.add("open");
+  },300);
+
+  startMusic();
+}
+
+document.addEventListener("pointerdown",()=>startMusic(),{once:true});
+
+bgMusic.addEventListener("error",()=>{
+  alert("Song file nahi mil rahi. Check karo ki birthday-song.mp3 aur index.html same folder mein hain.");
+});
+
+bgMusic.addEventListener("play",()=>{
+  document.getElementById("musicButton").textContent="♫ Pause Song";
+});
+
+bgMusic.addEventListener("pause",()=>{
+  document.getElementById("musicButton").textContent="♫ Play Song";
+});
+</script>
+
+</body>
+</html>
